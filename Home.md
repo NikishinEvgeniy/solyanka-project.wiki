@@ -65,7 +65,7 @@
 ### Результаты тестирования
 
 - [Тест-кейсы](https://github.com/NikishinEvgeniy/solyanka-project/wiki/Тест‐кейсы).
-- Отчёт о регрессионном тестировании — УКАЗАТЬ
+- [Отчёт о регрессионном тестировании](https://github.com/NikishinEvgeniy/solyanka-project/wiki/Регрессионное-тестирование)
 - [CI/CD](https://github.com/NikishinEvgeniy/solyanka-project/actions).
 
 ### Известные ограничения
