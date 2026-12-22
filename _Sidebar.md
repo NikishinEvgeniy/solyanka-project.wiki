@@ -24,6 +24,7 @@
 **Тестирование**
 
 - [Тест-кейсы](https://github.com/NikishinEvgeniy/solyanka-project/wiki/Тест‐кейсы)
+- [Регрессионное тестирование](https://github.com/NikishinEvgeniy/solyanka-project/wiki/Регрессионное-тестирование)
 
 **Правовые документы**
 
